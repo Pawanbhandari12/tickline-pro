@@ -1,0 +1,6 @@
+node_modules/
+data/
+research/data/
+research/reports/
+server/models/*.json
+.DS_Store

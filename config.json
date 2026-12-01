@@ -1,0 +1,22 @@
+{
+  "port": 8080,
+  "symbols": ["BTCUSDT", "XAUUSDT"],
+  "timeframes": ["15m", "30m"],
+  "balance": 10000,
+  "risk": 1,
+  "feePct": 0.05,
+  "left": 5,
+  "right": 5,
+  "eqTol": 0.05,
+  "minConf": 3,
+  "sweepWin": 15,
+  "structWin": 10,
+  "limitBars": 3,
+  "maxRiskATR": 5,
+  "maxFeeR": 0.5,
+  "notify": {
+    "preAlerts": true,
+    "tradeUpdates": true,
+    "minProbability": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "tickline-pro",
+  "version": "2.0.0",
+  "private": true,
+  "description": "24/7 SMC signal server for BTC/USD and XAU/USD with push alerts, paper trading and a Python-trained signal filter",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "sim": "node server/index.js --sim",
+    "history": "node tools/py.js research/download.py",
+    "label": "node tools/label.js",
+    "train": "node tools/py.js research/train.py",
+    "pipeline": "node tools/py.js research/download.py && node tools/label.js && node tools/py.js research/train.py",
+    "test": "node tools/selftest.js"
+  },
+  "dependencies": {
+    "web-push": "3.6.7",
+    "ws": "8.18.0"
+  }
+}
