@@ -105,3 +105,9 @@ All settings are in `config.json` (restart after editing). Balance, risk and the
 * Binance is blocked in some countries (for example the USA). The server needs `api.binance.com` and `fapi.binance.com`.
 * The dashboard only listens on your own computer. `npm start -- --lan` opens it to your home network.
 * Your broker (e.g. Exness) quotes its own bid/ask, so its prices differ slightly from Binance. Compare on TradingView with the symbols above.
+
+## Vercel (static dashboard only)
+
+Vercel cannot run the 24/7 server (it needs a process that never stops, and Vercel only runs short functions). `vercel.json` deploys just the dashboard from `public/` as a static site.
+
+In that mode the page connects to Binance directly from the browser. Alerts and paper trades run only while the tab is open, and there are no push notifications. For real 24/7 alerts, run the server on your own computer or a VPS (Railway, Render, Fly.io or a small VPS all work).
