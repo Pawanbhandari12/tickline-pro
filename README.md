@@ -108,6 +108,10 @@ All settings are in `config.json` (restart after editing). Balance, risk and the
 
 ## Vercel (static dashboard only)
 
-Vercel cannot run the 24/7 server (it needs a process that never stops, and Vercel only runs short functions). `vercel.json` deploys just the dashboard from `public/` as a static site.
+Vercel cannot run the 24/7 server (it needs a process that never stops; Vercel only runs short functions). `vercel.json` and `.vercelignore` deploy just the dashboard from `public/` as a static site, with no build step. The build was tested with the Vercel CLI.
+
+1. Vercel → Add New → Project → import this repo.
+2. Leave Framework Preset on **Other** and Root Directory empty. The settings come from `vercel.json`.
+3. Deploy.
 
 In that mode the page connects to Binance directly from the browser. Alerts and paper trades run only while the tab is open, and there are no push notifications. For real 24/7 alerts, run the server on your own computer or a VPS (Railway, Render, Fly.io or a small VPS all work).

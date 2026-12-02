@@ -1,0 +1,10 @@
+# Vercel only needs the static dashboard in public/. Everything else is the 24/7 server and Python research tools.
+research
+server
+tools
+data
+config.json
+package.json
+package-lock.json
+requirements.txt
+*.py
